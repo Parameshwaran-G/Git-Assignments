@@ -1,0 +1,4 @@
+git add attendance.py report.py
+git commit -m "add attendance report"
+
+git status
