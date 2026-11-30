@@ -1,0 +1,5 @@
+git config user.name "Arjun Kumar"
+git config user.email "arjun@example.com"
+
+git add index.html style.css
+git commit -m "initial landing page"
