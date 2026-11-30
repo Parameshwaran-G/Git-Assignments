@@ -1,0 +1,4 @@
+git clone https://github.com/techsoft/inventory-system.git inventory-system
+cd inventory-system
+
+git log --oneline
